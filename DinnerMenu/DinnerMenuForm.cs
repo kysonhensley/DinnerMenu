@@ -1,3 +1,9 @@
+//Kyson Hensley
+//RCET2265
+//Spring 2026
+//DinnerMenu Program
+//https://github.com/kysonhensley/DinnerMenu.git
+
 namespace DinnerMenu
 {
     public partial class DinnerMenuForm : Form
